@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1055585091974",
+    "project_id": "gymalyze",
+    "storage_bucket": "gymalyze.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055585091974:android:c0764bfdb7102e09f2ac07",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAWHKeVrbpzW2IcoSE6vlqatoG20EjAak"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
